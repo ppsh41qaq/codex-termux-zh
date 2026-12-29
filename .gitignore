@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.deb
+*.tar.gz
+/codex
+/codex-zh
+/codex-code-mode-host
+/.codex/
